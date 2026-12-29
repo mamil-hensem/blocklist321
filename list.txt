@@ -6,7 +6,7 @@
 # Date: 30 December 2026 02:00:00 (UTC+8)
 # The unified hosts file was not used while generating this file.
 # Extensions used to generate this file: porn
-# Number of unique domains: 73
+# Number of unique domains: 74
 #
 # ===============================================================
 
@@ -71,6 +71,7 @@
 0.0.0.0 s201.erome.com
 0.0.0.0 s202.erome.com
 0.0.0.0 s203.erome.com
+0.0.0.0 s300.erome.com
 0.0.0.0 video-pool-a.eromecdn.com
 0.0.0.0 video-pool-b.eromecdn.com
 0.0.0.0 video-pool-c.eromecdn.com
